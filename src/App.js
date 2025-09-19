@@ -456,7 +456,7 @@ Category: ${listing.category}${listing.isAIGenerated ? '\n\n✨ Enhanced with AI
     <div className="container">
       <div className="max-width">
         <h1 className="title">
-          🤖 AI-Powered Resell Listing Generator
+          🤖 AI-Powered Second-hand Listing Generator
         </h1>
 
         <div className="grid">
